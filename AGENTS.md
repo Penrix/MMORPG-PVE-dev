@@ -1,6 +1,8 @@
 # MMORPG-PVE Development Agent Guide
 
 > **REPOSITORY IDENTITY GUARDRAIL (2026-11-22): the active NarraLume engineering repository is `Penrix/MMORPG-PVE-dev`. `Penrix/MMORPG-PVE` is a legacy prototype/history repository and MUST NOT receive current Module 1/2/3 implementation work. A wrong-repo Module-3 Draft PR was archived on 2026-11-22. Before any write, verify repository + active branch/PR.**
+>
+> **DUAL-AGENT COLLABORATION GUARDRAIL (2026-12-06): this repository is jointly operated by local Antigravity and cloud Gemini Web (`@GitHub MCP Server`) with GitHub as the handoff hub. Read [HANDOFF.md](HANDOFF.md) and [docs/mmorpg/COLLABORATION.md](docs/mmorpg/COLLABORATION.md) before starting work and update `HANDOFF.md` before finishing. Cloud/web edits to code or JSON datasets MUST go through a `web-gemini/<topic>` branch + PR rather than pushing untested code directly to `main`, and MUST NOT delete existing files without explicit user approval.**
 
 **For any coding or architecture task in this fork, read [docs/mmorpg/CURRENT.md](docs/mmorpg/CURRENT.md) FIRST, then the current authority document for the target module.** `README.md` is navigation; old audit / implementation / history files do not regain authority merely because they contain more detail. This repository is a NarraLume-based development fork, not a from-scratch rewrite.
 
