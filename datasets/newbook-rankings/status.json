@@ -1,22 +1,21 @@
 {
-  "updatedAt": "2026-12-08T06:31:48.564Z",
-  "observedDate": "2026-12-08",
-  "partial": false,
-  "total": 596,
-  "addedThisRun": 71,
-  "updatedThisRun": 201,
-  "skippedInvalidThisRun": 2,
+  "updatedAt": "2026-12-11T09:48:16.494Z",
+  "observedDate": "2026-12-11",
+  "partial": true,
+  "total": 672,
+  "addedThisRun": 76,
+  "updatedThisRun": 191,
+  "skippedInvalidThisRun": 0,
   "byPlatform": {
-    "ciweimao": 18,
-    "fanqie": 391,
-    "qidian": 187
+    "fanqie": 443,
+    "qidian": 211,
+    "ciweimao": 18
   },
   "rawFiles": {
-    "刺猬猫新书榜_20261208.md": 10,
-    "番茄男频新书榜_全题材_20261208.md": 190,
-    "起点三江推荐_20261208.md": 17,
-    "起点公众作者新书榜_20261208.md": 20,
-    "起点新人作者新书榜_20261208.md": 20,
-    "起点签约作者新书榜_20261208.md": 20
+    "番茄男频新书榜_全题材_20261211.md": 190,
+    "起点三江推荐_20261211.md": 17,
+    "起点公众作者新书榜_20261211.md": 20,
+    "起点新人作者新书榜_20261211.md": 20,
+    "起点签约作者新书榜_20261211.md": 20
   }
 }
