@@ -91,6 +91,7 @@ Upgrade Ladder
 | 文档                                                                                      | 仍然有效的部分                                                 | 不得怎样误读                                                                 |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | [10 Module 2 Cognition / Guardrails](10-module2-cognition-and-error-guardrails.md)        | Module 2 历次纠错与禁令                                        | 不能覆盖 13～15 最新轻量 Atlas 定义                                          |
+| [28 World Atlas Obsidian/MCP & Anti-Drift](28-world-atlas-obsidian-mcp-and-anti-drift-guardrails.md) | 三插件底座（SilverBullet+Breadcrumbs+Relations）、十家族×以人为本双轴与 2026-12-17 防脱节纠偏边界 | 必须服从 13～15 与 25；不得另起卡片类型或把单一理论抽成硬表                  |
 | [11 World Fork / Diff / Character Invariants](11-world-fork-diff-character-invariants.md) | Source mother world 与 Project Reality Fork/Diff；人物内核稳定 | 不能把“人物内核稳定”误读成 Agent 可否决作者编剧线                            |
 | [18 Story Runtime Core](18-story-runtime-core.md)                                         | Character Observation / Action / Arbitration 的实现子程序      | **不是第三模块总架构。** Agent 只在作者人物线内找符合人设的具体演法          |
 | [19 Expectation / Narrative Runtime](19-expectation-narrative-runtime.md)                 | 稀缺、固有认知、信息差、Reader Time、payoff 连续性             | 旧的“设计不预设人物结果 / Agent拥有剧情否决权”措辞已被 23 覆盖               |
@@ -162,6 +163,7 @@ CURRENT.md
 → 14
 → 15
 → 25（World Objects × Creative Materials）
+→ 28（Obsidian/MCP 落地边界与防脱节锚点）
 → 10 / 11（纠错与 Fork 语义）
 → 12（仅查历史实现）
 ```
